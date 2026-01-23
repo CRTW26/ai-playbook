@@ -1,0 +1,7 @@
+(If not already done) Read `.ai/adapters/claude-code/BOOT.md` and follow it.
+Then follow `.ai/prompts/implement.txt`.
+
+Context:
+- <FEATURE SCOPE>
+- <SPEC LINKS/SECTIONS>
+- <DESIGN DELIVERABLE IF ANY>

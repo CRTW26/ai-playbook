@@ -1,0 +1,3 @@
+Read and follow `.ai/adapters/claude-code/BOOT.md`.
+Use `.ai/*` playbook files as the source of truth (do not invent conventions).
+Keep outputs strictly in the relevant contract format; if you can't run checks, list exact commands to run.

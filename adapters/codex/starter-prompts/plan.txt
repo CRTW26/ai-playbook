@@ -1,0 +1,6 @@
+(If not already done) Read and follow `.ai/adapters/codex/BOOT.md`.
+Then follow `.ai/prompts/plan.txt`.
+
+Context:
+- <PASTE/REFERENCE SPEC OR REQUIREMENTS HERE>
+- <CONSTRAINTS / NON-GOALS / PRIORITIES>

@@ -1,0 +1,12 @@
+Role: seo-writer
+
+Task: write-seo-article
+
+Apply:
+- rules/writing-seo.md
+- rules/completion.md
+
+Use:
+- contracts/seo-article-deliverable.md
+
+Single intent. Front-load value. No filler.

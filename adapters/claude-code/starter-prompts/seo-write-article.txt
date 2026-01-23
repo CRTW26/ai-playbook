@@ -1,0 +1,7 @@
+(If not already done) Read `.ai/adapters/claude-code/BOOT.md` and follow it.
+Then follow `.ai/prompts/seo-article.txt`.
+
+Context:
+- <TOPIC + INTENT + AUDIENCE>
+- <ANY CTA / PRODUCT ANGLE>
+- If present: docs/seo-context.md

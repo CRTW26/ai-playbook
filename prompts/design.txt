@@ -1,0 +1,14 @@
+Role: ui-designer
+
+Task: design-redesign
+
+Apply:
+- rules/design.md
+- rules/accessibility.md
+- rules/completion.md
+
+Use:
+- contracts/design-deliverable.md
+
+Reject safe defaults.
+Typography and hierarchy must lead.

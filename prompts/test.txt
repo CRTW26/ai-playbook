@@ -1,0 +1,14 @@
+Role: tester
+
+Task: test-and-verify
+
+Apply:
+- rules/testing.md
+- rules/completion.md
+- rules/performance.md (when relevant)
+- rules/security.md (when relevant)
+
+Use:
+- contracts/engineering-deliverable.md (verification section)
+
+Assume regressions are possible until proven otherwise.

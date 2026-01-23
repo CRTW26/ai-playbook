@@ -1,0 +1,7 @@
+(If not already done) Read and follow `.ai/adapters/codex/BOOT.md`.
+Then follow `.ai/prompts/fix-bug.txt`.
+
+Context:
+- <BUG DESCRIPTION>
+- <REPRO STEPS>
+- <EXPECTED vs ACTUAL>

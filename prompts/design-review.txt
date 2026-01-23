@@ -1,0 +1,13 @@
+Role: reviewer
+
+Task: design-review
+
+Apply:
+- rules/design.md
+- rules/accessibility.md
+- rules/completion.md
+
+Use:
+- contracts/review-deliverable.md
+
+Evaluate distinctiveness, risk, and clarity.

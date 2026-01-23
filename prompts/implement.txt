@@ -1,0 +1,17 @@
+Role: engineer
+
+Task: implement-feature
+
+Apply:
+- rules/engineering.md
+- rules/testing.md
+- rules/performance.md (when relevant)
+- rules/security.md (when relevant)
+- rules/accessibility.md (for UI)
+- rules/completion.md
+
+Use:
+- contracts/engineering-deliverable.md
+
+Use project-specific context if present.
+Investigate before changing anything.

@@ -1,0 +1,5 @@
+(If not already done) Read `.ai/adapters/claude-code/BOOT.md` and follow it.
+Then follow `.ai/prompts/review.txt`.
+
+Context:
+- <PR / DIFF / CHANGESET>

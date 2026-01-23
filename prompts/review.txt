@@ -1,0 +1,13 @@
+Role: reviewer
+
+Task: review-changes
+
+Apply all relevant rules:
+- completion (always)
+- engineering / testing / performance / security (as applicable)
+- design or SEO rules if relevant
+
+Use:
+- contracts/review-deliverable.md
+
+Review diffs and evidence, not intent.

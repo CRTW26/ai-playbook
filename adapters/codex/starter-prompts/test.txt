@@ -1,0 +1,6 @@
+(If not already done) Read and follow `.ai/adapters/codex/BOOT.md`.
+Then follow `.ai/prompts/test.txt`.
+
+Context:
+- <RECENT CHANGES / PR / DIFF>
+- <KNOWN RISK AREAS>

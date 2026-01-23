@@ -1,0 +1,13 @@
+Role: engineer
+
+Task: plan-work
+
+Apply:
+- principles.md
+- rules/completion.md
+
+Use:
+- contracts/engineering-deliverable.md (planning sections only)
+
+Clarify scope, constraints, risks, and next steps.
+Call out non-goals explicitly.
